@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.6.16](https://github.com/grafana/loki/compare/v3.6.15...v3.6.16) (2026-08-24)
+
+
+### Bug Fixes
+
+* **security/UNKNOWN/:** Update module go.etcd.io/etcd/client/pkg/v3 to v3.5.33 [SECURITY] (release-3.6.x) ([#24062](https://github.com/grafana/loki/issues/24062)) ([bf4b367](https://github.com/grafana/loki/commit/bf4b3670ff3e2eb9f29183d6dfb4d729b83f62ec))
+
 ## [3.6.15](https://github.com/grafana/loki/compare/v3.6.14...v3.6.15) (2026-08-05)
 
 
